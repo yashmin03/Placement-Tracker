@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Placement Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Placement Tracker</h1></header>
+  <main>
+    <section class="card">
+      <h2>Apply to a company</h2>
+      <select id="student"></select>
+      <select id="company"></select>
+      <button id="applyBtn">Apply</button>
+      <p id="msg"></p>
+    </section>
+    <section class="card"><h2>Applications</h2><table id="apps"></table></section>
+    <section class="card"><h2>Company stats (SQL RANK + GROUP BY)</h2><table id="stats"></table></section>
+    <section class="card">
+      <h2>AI interview questions</h2>
+      <select id="aiCompany"></select>
+      <input id="aiSkill" value="Java" aria-label="Skill">
+      <button id="aiBtn">Generate</button>
+      <pre id="aiOut"></pre>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

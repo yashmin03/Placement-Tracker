@@ -1,0 +1,17 @@
+:root { --bg:#f4f6fb; --card:#fff; --ink:#1b2430; --brand:#1a56db; --line:#e2e6ee; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#12161d; --card:#1b212b; --ink:#e8ecf3; --brand:#6b9bff; --line:#2c3441; }
+}
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+header { background:var(--brand); color:#fff; padding:1rem 1.5rem; }
+h1 { margin:0; font-size:1.3rem; }
+main { max-width:900px; margin:1rem auto; padding:0 1rem; display:grid; gap:1rem; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:1rem; overflow-x:auto; }
+h2 { margin-top:0; font-size:1.05rem; }
+select, input, button { padding:.5rem; margin:.2rem; border-radius:6px; border:1px solid var(--line); background:var(--card); color:var(--ink); }
+button { background:var(--brand); color:#fff; border:0; cursor:pointer; }
+table { width:100%; border-collapse:collapse; }
+th, td { text-align:left; padding:.45rem; border-bottom:1px solid var(--line); }
+pre { white-space:pre-wrap; }
+#msg.err { color:#d33; } #msg.ok { color:#2a9d4a; }
